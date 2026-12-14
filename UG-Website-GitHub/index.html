@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>UG Logistics – Global Freight & 3PL Solutions</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div class="draft-flag"><b>DRAFT</b> · Sample content – not real company information</div>
+
+<!-- Popup announcement -->
+<div class="popup" id="popup" role="dialog" aria-modal="true">
+ <div class="pbox">
+  <button class="x" aria-label="Close" onclick="closePopup()">×</button>
+  <div class="ph"><span class="tag">IMPORTANT UPDATE</span><h3>Peak Season 2026 – Book Your Space Early</h3></div>
+  <div class="pb">
+   <p>Carrier capacity is tightening ahead of the year-end peak. UG Logistics customers can lock in ocean and air space now with guaranteed rates through January 2027.</p>
+   <a href="#quote" class="btn" onclick="closePopup()">Get a Quote</a>
+  </div>
+ </div>
+</div>
+
+<!-- Search overlay -->
+<div class="search-ov" id="search">
+ <button class="close" onclick="toggleSearch(false)" aria-label="Close">×</button>
+ <h3>Type To Search</h3>
+ <input type="search" placeholder="Search services, articles…" id="searchInput">
+</div>
+
+<!-- Mobile nav -->
+<div class="mnav" id="mnav">
+ <button class="close" onclick="toggleMenu(false)" aria-label="Close">×</button>
+ <a href="index.html">Home</a><a href="about.html">About Us</a><a href="#services">Services</a>
+ <a class="sm" href="#services">Ocean Freight</a><a class="sm" href="#services">Air Freight</a><a class="sm" href="#services">Customs Clearance</a><a class="sm" href="#services">Warehousing</a>
+ <a href="#blog">Resources</a><a href="#blog">Blog</a><a href="contact.html">Contact Us</a>
+ <a href="#quote" class="btn" style="margin-top:20px;text-align:center">Get a Quote</a>
+</div>
+
+<div class="topbar"><div class="wrap">
+ <div><span>☎ +84 28 1234 5678</span><span class="hide-sm">✉ info@uglogistics.com</span></div>
+ <div class="hide-sm"><span>Mon – Sat: 8:00 – 18:00</span><span>🌐 EN | VI</span></div>
+</div></div>
+
+<header>
+ <div class="wrap">
+  <a href="index.html" class="logo">
+   <svg viewBox="0 0 44 32"><rect x="0" y="6" width="9" height="4" fill="#EF5927"/><rect x="0" y="14" width="13" height="4" fill="#EF5927"/><rect x="0" y="22" width="9" height="4" fill="#EF5927"/><path d="M16 4h26l-4 24H12z" fill="#EF5927"/><path d="M20 10h16M19 16h16M18 22h16" stroke="#fff" stroke-width="2"/></svg>
+   <div>UG<small>LOGISTICS</small></div>
+  </a>
+  <nav>
+   <ul>
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li class="has-sub"><a href="#services">Services</a>
+     <ul class="sub">
+      <li><a href="#services">Ocean Freight Shipping</a></li><li><a href="#services">Air Freight</a></li>
+      <li><a href="#services">Freight Forwarding</a></li><li><a href="#services">Customs Clearance</a></li>
+      <li><a href="#services">Trucking & Domestic Delivery</a></li><li><a href="#services">Warehousing & Distribution</a></li>
+      <li><a href="#services">Purchase Order Management</a></li><li><a href="#services">Cargo Insurance</a></li>
+     </ul></li>
+    <li class="has-sub"><a href="#blog">Resources</a>
+     <ul class="sub"><li><a href="#">Payments</a></li><li><a href="#">FAQs</a></li><li><a href="#">Downloads</a></li><li><a href="#blog">Knowledge Hub</a></li><li><a href="#newsletter">Newsletter</a></li></ul></li>
+    <li><a href="contact.html">Contact Us</a></li>
+    <li><a href="#blog">Blog</a></li>
+   </ul>
+  </nav>
+  <div class="hdr-right">
+   <button class="icon-btn" onclick="toggleSearch(true)" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+   <a href="#quote" class="btn" style="padding:12px 22px">Get a Quote</a>
+   <button class="icon-btn burger" onclick="toggleMenu(true)" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+ </div>
+</header>
+
+<!-- Hero slider -->
+<section class="hero" id="hero">
+ <div class="slide on"><img src="img/hero-port.jpg" alt="Container port">
+  <div class="cap"><div class="wrap"><div class="inner"><span class="eyebrow">Innovative · Personalized Care</span>
+   <h1>Logistics Solutions Delivered With Precision &amp; Care</h1>
+   <p>We combine modern technology with a dedicated team to move your cargo safely and on time — from factory floor to final destination.</p>
+   <div class="btns"><a href="#services" class="btn">How We Work</a><a href="#quote" class="btn ghost">Get a Quote</a></div></div></div></div></div>
+ <div class="slide"><img src="img/hero-ship.jpg" alt="Container ship at sea">
+  <div class="cap"><div class="wrap"><div class="inner"><span class="eyebrow">Ocean Freight</span>
+   <h1>Endless Logistics Solutions – The Smart Way To Destination</h1>
+   <p>FCL &amp; LCL shipping on major trade lanes with competitive rates and real-time visibility.</p>
+   <div class="btns"><a href="#services" class="btn">Our Services</a><a href="#quote" class="btn ghost">Get a Quote</a></div></div></div></div></div>
+ <div class="slide"><img src="img/hero-air.jpg" alt="Air cargo">
+  <div class="cap"><div class="wrap"><div class="inner"><span class="eyebrow">UG Skies · Air Cargo</span>
+   <h1>Time-Critical Air Freight, Handled End To End</h1>
+   <p>From airport arrival to doorstep delivery — fast, secure handling for urgent shipments.</p>
+   <div class="btns"><a href="#services" class="btn">Learn More</a><a href="#quote" class="btn ghost">Get a Quote</a></div></div></div></div></div>
+ <div class="slide"><img src="img/hero-truck.jpg" alt="Truck on highway">
+  <div class="cap"><div class="wrap"><div class="inner"><span class="eyebrow">Drayage &amp; Trucking</span>
+   <h1>Reliable Road Transport Across Every Route</h1>
+   <p>Container drayage and domestic delivery with a fleet you can track in real time.</p>
+   <div class="btns"><a href="#services" class="btn">How We Work</a><a href="#quote" class="btn ghost">Get a Quote</a></div></div></div></div></div>
+ <div class="arrows"><button onclick="heroGo(-1)" aria-label="Previous">←</button><button onclick="heroGo(1)" aria-label="Next">→</button></div>
+ <div class="dots" id="heroDots"></div>
+</section>
+
+<!-- Client logos -->
+<section class="navy logos">
+ <div class="track" id="logoTrack">
+  <div class="clogo"><i></i>NORTHWIND</div><div class="clogo"><i class="c"></i>BLUEWAVE</div><div class="clogo"><i class="d"></i>APEX FOODS</div>
+  <div class="clogo"><i></i>ORION TECH</div><div class="clogo"><i class="c"></i>SAIGON TEXTILE</div><div class="clogo"><i class="d"></i>MERIDIAN</div><div class="clogo"><i></i>LOTUS RETAIL</div>
+ </div>
+</section>
+
+<!-- Services -->
+<section class="sec" id="services">
+ <div class="wrap">
+  <div class="reveal"><span class="eyebrow">What We Do</span>
+  <h2 class="title">Our Range of <span class="hl">3PL Services</span></h2>
+  <p class="lead">UG Logistics provides end-to-end third-party logistics designed to optimize your supply chain. From freight management to warehousing, we deliver solutions tailored to your business for efficient and reliable global trade.</p></div>
+  <div class="svc-grid">
+   <a href="#" class="svc reveal"><svg viewBox="0 0 48 48"><path d="M4 32h40l-5 9H9z"/><path d="M10 32V22h28v10M16 22v-8h16v8M22 14V7"/><path d="M2 44c4 0 4-2 8-2s4 2 8 2 4-2 8-2 4 2 8 2 4-2 8-2"/></svg><h3>Freight Forwarding</h3><p>Global forwarding that connects your business to international markets with smooth operations.</p><span class="more">READ MORE</span></a>
+   <a href="#" class="svc reveal"><svg viewBox="0 0 48 48"><circle cx="24" cy="13" r="7"/><path d="M14 9h20M10 44c0-9 6-15 14-15s14 6 14 15z"/><path d="M20 35h8v6h-8z"/></svg><h3>Customs Clearance</h3><p>Swift, fully compliant customs brokerage ensuring seamless cross-border trade.</p><span class="more">READ MORE</span></a>
+   <a href="#" class="svc reveal"><svg viewBox="0 0 48 48"><path d="M8 18h32v24H8z"/><path d="M14 18v24M20 18v24M26 18v24M32 18v24M4 18l20-12 20 12"/></svg><h3>Cargo Insurance</h3><p>Comprehensive coverage to protect your goods against unforeseen risks in transit.</p><span class="more">READ MORE</span></a>
+   <a href="#" class="svc reveal"><svg viewBox="0 0 48 48"><path d="M3 12h26v22H3zM29 20h9l7 7v7H29z"/><circle cx="11" cy="37" r="4"/><circle cx="37" cy="37" r="4"/></svg><h3>Drayage &amp; Trucking</h3><p>Timely, secure drayage and truck delivery across domestic routes.</p><span class="more">READ MORE</span></a>
+   <a href="#" class="svc reveal"><svg viewBox="0 0 48 48"><path d="M4 18 24 6l20 12v26H4z"/><path d="M12 44V24h24v20M12 31h24M12 38h24"/></svg><h3>Warehousing</h3><p>Flexible, secure storage and distribution solutions built around your inventory.</p><span class="more">READ MORE</span></a>
+   <a href="#" class="svc reveal"><svg viewBox="0 0 48 48"><path d="M10 4h22l8 8v32H10z"/><path d="M16 18h18M16 25h18M16 32h10"/><path d="m28 36 4 4 8-9"/></svg><h3>PO Management</h3><p>Purchase order tracking that keeps suppliers, factories and shipments in sync.</p><span class="more">READ MORE</span></a>
+   <a href="#" class="svc reveal"><svg viewBox="0 0 48 48"><circle cx="24" cy="16" r="8"/><path d="M8 44c0-9 7-15 16-15s16 6 16 15"/><path d="M36 8l6-4M38 16h6"/></svg><h3>Logistics Consulting</h3><p>Expert guidance to optimize routes, costs and supply-chain strategy.</p><span class="more">READ MORE</span></a>
+   <a href="#" class="svc reveal"><svg viewBox="0 0 48 48"><path d="M24 4 40 10v12c0 10-7 18-16 22C15 40 8 32 8 22V10z"/><path d="m17 24 5 5 10-11"/></svg><h3>Compliance Coaching</h3><p>Training and audits that keep your import/export operations fully compliant.</p><span class="more">READ MORE</span></a>
+  </div>
+ </div>
+</section>
+
+<!-- Why choose us -->
+<section class="sec why navy" id="about">
+ <div class="wrap">
+  <div class="why-img reveal"><img src="img/warehouse-worker.jpg" alt="Logistics specialist"><div class="badge"><b>15+</b>Years of Experience</div></div>
+  <div class="reveal">
+   <span class="eyebrow">Why UG Logistics</span>
+   <h2 class="title">Few Reasons Why You Should Choose Us</h2>
+   <p>We treat every shipment like it's our own — with transparent pricing, proactive communication and a global agent network that gets cargo where it needs to be.</p>
+   <div class="why-list">
+    <div><h3>Fast Delivery</h3><p>We prioritize speed at every step so your shipments arrive promptly and reliably.</p></div>
+    <div><h3>Real-Time Tracking</h3><p>Stay informed with live updates and full visibility throughout the shipping process.</p></div>
+    <div><h3>Expert Team</h3><p>Trained professionals with years of experience handling complex logistics needs.</p></div>
+    <div><h3>24/7 Helpline</h3><p>Round-the-clock support for every inquiry — our team is always ready to assist.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+ <div class="wrap">
+  <div class="stat"><b data-count="1200000" data-suffix="+">0</b><span>Metric Tons Shipped</span></div>
+  <div class="stat"><b data-count="120" data-suffix="+">0</b><span>Countries Covered</span></div>
+  <div class="stat"><b data-count="850000" data-suffix="+">0</b><span>Total Shipments</span></div>
+  <div class="stat"><b data-count="9500" data-suffix="+">0</b><span>Satisfied Clients</span></div>
+ </div>
+</section>
+
+<!-- Customs / certification feature -->
+<section class="sec">
+ <div class="wrap split">
+  <div class="reveal"><img src="img/customs.jpg" alt="Customs inspection at port"></div>
+  <div class="reveal">
+   <span class="eyebrow">Certified &amp; Compliant</span>
+   <h2 class="title">Secure Supply Chains Start With Compliance</h2>
+   <p>As a certified customs broker and freight forwarder, UG Logistics follows international supply-chain security standards so your cargo moves with fewer inspections, delays and surprises.</p>
+   <ul class="checks"><li>Licensed customs brokerage</li><li>AEO-ready documentation &amp; processes</li><li>Pre-cleared filings to cut dwell time</li></ul>
+   <a href="#quote" class="btn">Talk To An Expert</a>
+  </div>
+ </div>
+</section>
+
+<!-- Partners -->
+<section class="navy partners">
+ <div class="wrap">
+  <h2 class="title">Our Trusted <span class="hl">Partners</span></h2>
+  <div class="pgrid"><div>OCEANLINE</div><div>PACIFICA</div><div>SEAROUTE</div><div>BLUESTAR</div><div>AIRLINK</div><div>CARGOWAY</div></div>
+ </div>
+</section>
+
+<!-- Industries -->
+<section class="sec ind">
+ <img class="bg" src="img/warehouse.jpg" alt="">
+ <div class="wrap">
+  <span class="eyebrow">Industries</span>
+  <h2 class="title">Industries We Serve</h2>
+  <p class="lead">Specialized logistics programs for the sectors that keep the world moving.</p>
+  <div class="igrid"><div>Maritime</div><div>Healthcare &amp; Pharma</div><div>Energy &amp; Chemicals</div><div>Oil &amp; Gas</div><div>Electronics</div><div>Automotive</div><div>Technology</div><div>Fashion &amp; Retail</div><div>Aerospace</div><div>Solar &amp; Semiconductors</div></div>
+ </div>
+</section>
+
+<!-- Feature cards -->
+<section class="sec fcards">
+ <div class="wrap fgrid">
+  <div class="fcard reveal"><div class="top"><h4>Global Shipping Expertise</h4><div class="ic"><svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/></svg></div></div><p>Delivering precision and reliability across oceans with every shipment.</p></div>
+  <div class="fcard reveal"><div class="top"><h4>Freight Forwarding Mastery</h4><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16"/><path d="m8 12 3 3 5-6"/></svg></div></div><p>Connecting your business to global markets seamlessly.</p></div>
+  <div class="fcard reveal"><div class="top"><h4>Warehousing Excellence</h4><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13M7 21v-8h10v8"/></svg></div></div><p>Flexible, data-driven solutions for optimized distribution.</p></div>
+ </div>
+</section>
+
+<!-- Certifications -->
+<section class="sec navy certs">
+ <div class="wrap">
+  <h2 class="title">Certifications &amp; Registrations</h2>
+  <p class="lead" style="margin:0 auto">Recognized by leading industry bodies for quality, safety and compliance.</p>
+  <div class="cgrid">
+   <div class="cert"><div class="seal">FIATA</div><span>Member</span></div>
+   <div class="cert"><div class="seal">ISO</div><span>9001:2015</span></div>
+   <div class="cert"><div class="seal">IATA</div><span>Cargo Agent</span></div>
+   <div class="cert"><div class="seal">AEO</div><span>Authorized Operator</span></div>
+   <div class="cert"><div class="seal">VLA</div><span>Logistics Association</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- Testimonials -->
+<section class="sec testi">
+ <div class="wrap">
+  <h2 class="title">What People Say About <span class="hl">UG Logistics</span></h2>
+  <p class="lead" style="margin:0 auto">Our clients value our reliable service, clear communication and commitment to results.</p><p class="sample-note">Sample testimonials for layout preview only.</p>
+  <div class="tview"><div class="ttrack" id="ttrack">
+   <div class="tcard"><div><div class="stars">★★★★★</div><p>The team was communicative, knowledgeable and easy to work with. The whole process went smoothly from booking to delivery.</p><h4>Minh Tran</h4><small>IMPORTER · HCMC</small></div></div>
+   <div class="tcard"><div><div class="stars">★★★★★</div><p>Fast replies and a very professional team. Our customs clearance has never been this quick.</p><h4>Sarah Lim</h4><small>PROCUREMENT MANAGER</small></div></div>
+   <div class="tcard"><div><div class="stars">★★★★★</div><p>Real-time tracking and proactive updates gave us full confidence during peak season.</p><h4>David Nguyen</h4><small>E-COMMERCE FOUNDER</small></div></div>
+   <div class="tcard"><div><div class="stars">★★★★★</div><p>Competitive rates and they always find space for us, even when the market is tight.</p><h4>Hana Sato</h4><small>SUPPLY CHAIN LEAD</small></div></div>
+   <div class="tcard"><div><div class="stars">★★★★★</div><p>Their warehousing team handles our inventory like it's their own. Highly recommended.</p><h4>James Carter</h4><small>RETAIL DIRECTOR</small></div></div>
+  </div></div>
+  <div class="tdots" id="tdots"></div>
+ </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+ <div class="wrap">
+  <div><h3>Have Questions? We're Here to Help.</h3><p>Talk to our logistics specialists today.</p></div>
+  <div class="contact">
+   <div><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><small>Call us</small><b>+84 28 1234 5678</b></div></div>
+   <div><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><div><small>Email us</small><b>info@uglogistics.com</b></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- Quote form -->
+<section class="sec quote" id="quote">
+ <div class="wrap">
+  <div style="text-align:center;margin-bottom:46px"><span class="eyebrow">Free Quote</span><h2 class="title">Request Your Logistics <span class="hl">Quote Now</span></h2></div>
+  <div class="split">
+   <div class="qimg reveal"><img src="img/control-room.jpg" alt="Logistics operations team"></div>
+   <form class="qf reveal" id="qf" novalidate>
+    <h3>Tell us about your shipment</h3>
+    <label for="svc">Service</label>
+    <select id="svc" required><option value="">Select Service</option><option>Ocean Freight Shipping</option><option>Air Freight</option><option>Freight Forwarding</option><option>Customs Clearance</option><option>Drayage &amp; Trucking</option><option>Warehousing</option><option>Cargo Insurance</option></select>
+    <div class="err" data-for="svc">Please choose a service.</div>
+    <label for="det">Shipment details</label>
+    <textarea id="det" placeholder="Weight, dimensions, origin, destination, ready date…" required></textarea>
+    <div class="err" data-for="det">Please describe your shipment.</div>
+    <div class="row">
+     <div><label for="nm">Your Name</label><input id="nm" required placeholder="Full name"><div class="err" data-for="nm">Name is required.</div></div>
+     <div><label for="ph">Phone Number</label><input id="ph" type="tel" required placeholder="+84 …"><div class="err" data-for="ph">Phone is required.</div></div>
+    </div>
+    <label for="em">Your Email</label>
+    <input id="em" type="email" required placeholder="you@company.com">
+    <div class="err" data-for="em">Please enter a valid email.</div>
+    <button class="btn" type="submit">Get My Free Quote</button>
+    <div class="ok" id="qok">✓ Thank you! Our team will contact you within 24 hours.</div>
+   </form>
+  </div>
+ </div>
+</section>
+
+<!-- Blog -->
+<section class="sec fcards" id="blog">
+ <div class="wrap">
+  <div class="blog-head"><div><span class="eyebrow">News &amp; Insights</span><h2 class="title" style="margin:0">Global Trade Update &amp; Blog</h2></div><a href="#" class="btn">View All Posts</a></div>
+  <div class="bgrid">
+   <article class="post reveal"><div class="thumb"><img src="img/hero-ship.jpg" alt=""><span class="date">28 Nov 2026</span></div><div class="body"><span class="cat">Ocean Freight</span><h3>Peak Season 2026: How Shippers Can Prepare</h3><p>Capacity, rates and booking tips to keep your cargo moving through the holidays.</p></div></article>
+   <article class="post reveal"><div class="thumb"><img src="img/customs.jpg" alt=""><span class="date">20 Nov 2026</span></div><div class="body"><span class="cat">Customs</span><h3>A Complete Guide to Import Documentation</h3><p>Everything you need to file correctly and avoid costly holds at the port.</p></div></article>
+   <article class="post reveal"><div class="thumb"><img src="img/hero-air.jpg" alt=""><span class="date">12 Nov 2026</span></div><div class="body"><span class="cat">Insights</span><h3>Air Freight vs Ocean Freight: Which Is Right for You?</h3><p>Compare cost, speed and reliability to choose the best mode for each shipment.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<!-- Footer -->
+<footer>
+ <div class="fnews" id="newsletter"><div class="wrap">
+  <h3>Subscribe to our newsletter</h3>
+  <form onsubmit="event.preventDefault();this.innerHTML='<p style=\'color:#fff;font-weight:700\'>✓ Thanks for subscribing!</p>'"><input type="email" required placeholder="Enter your email"><button class="btn">Subscribe</button></form>
+ </div></div>
+ <div class="fmain"><div class="wrap">
+  <div>
+   <a href="#" class="logo" style="margin-bottom:18px">
+    <svg viewBox="0 0 44 32"><rect x="0" y="6" width="9" height="4" fill="#EF5927"/><rect x="0" y="14" width="13" height="4" fill="#EF5927"/><rect x="0" y="22" width="9" height="4" fill="#EF5927"/><path d="M16 4h26l-4 24H12z" fill="#EF5927"/><path d="M20 10h16M19 16h16M18 22h16" stroke="#fff" stroke-width="2"/></svg>
+    <div>UG<small>LOGISTICS</small></div></a>
+   <p>UG Logistics is a 3PL company with a reliable global agent network. From freight forwarding and customs clearance to warehousing and PO management, we provide the best service with extra personal care.</p>
+   <div class="social"><a href="#">f</a><a href="#">in</a><a href="#">▶</a><a href="#">X</a></div>
+  </div>
+  <div><h4>Our Services</h4><ul>
+   <li><a href="#">Ocean Freight Shipping</a></li><li><a href="#">Air Freight</a></li><li><a href="#">Freight Forwarding</a></li><li><a href="#">Customs Clearance</a></li><li><a href="#">Drayage &amp; Trucking</a></li><li><a href="#">Warehousing</a></li><li><a href="#">Cargo Insurance</a></li></ul></div>
+  <div><h4>Branches</h4>
+   <div class="branch"><b>Hanoi</b>Cau Giay District, Hanoi<br>+84 24 1234 5678</div>
+   <div class="branch"><b>Da Nang</b>Hai Chau District, Da Nang<br>+84 236 123 456</div>
+   <div class="branch"><b>Singapore</b>Changi Business Park<br>+65 6123 4567</div>
+  </div>
+  <div><h4>Head Office</h4>
+   <div class="branch"><b>Ho Chi Minh City</b>123 Nguyen Van Linh, District 7<br>Ho Chi Minh City, Vietnam</div>
+   <ul><li>☎ +84 28 1234 5678</li><li>✉ info@uglogistics.com</li><li>🕘 Mon – Sat: 8:00 – 18:00</li></ul>
+  </div>
+ </div></div>
+ <div class="fbot"><div class="wrap"><span>© 2026 UG Logistics. All rights reserved.</span><span>Privacy Policy · Terms &amp; Conditions</span></div></div>
+</footer>
+
+<button class="totop" id="totop" aria-label="Back to top" onclick="scrollTo({top:0})">↑</button>
+
+<script src="js/site.js"></script>
+<script>
+// Popup
+const popup=document.getElementById('popup');
+setTimeout(()=>popup.classList.add('open'),1200);
+function closePopup(){popup.classList.remove('open')}
+popup.addEventListener('click',e=>{if(e.target===popup)closePopup()});
+// Hero slider
+const slides=[...document.querySelectorAll('.slide')],hd=document.getElementById('heroDots');let hi=0,ht;
+slides.forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Slide '+(i+1));b.onclick=()=>heroShow(i);hd.appendChild(b)});
+function heroShow(i){slides[hi].classList.remove('on');hd.children[hi].classList.remove('on');hi=(i+slides.length)%slides.length;slides[hi].classList.add('on');hd.children[hi].classList.add('on');clearInterval(ht);ht=setInterval(()=>heroGo(1),6000)}
+function heroGo(d){heroShow(hi+d)}
+heroShow(0);
+// Logo marquee duplicate
+const lt=document.getElementById('logoTrack');lt.innerHTML+=lt.innerHTML;
+// Testimonials
+const tt=document.getElementById('ttrack'),td=document.getElementById('tdots'),tc=tt.children.length;let ti=0,tTimer;
+function perView(){return innerWidth<=760?1:innerWidth<=1080?2:3}
+function tBuild(){td.innerHTML='';const pages=tc-perView()+1;for(let i=0;i<pages;i++){const b=document.createElement('button');b.onclick=()=>tGo(i);td.appendChild(b)}tGo(Math.min(ti,pages-1))}
+function tGo(i){const pages=tc-perView()+1;ti=(i+pages)%pages;tt.style.transform=`translateX(-${ti*100/perView()}%)`;[...td.children].forEach((b,k)=>b.classList.toggle('on',k===ti));clearInterval(tTimer);tTimer=setInterval(()=>tGo(ti+1),5000)}
+tBuild();addEventListener('resize',tBuild);
+// Quote form validation
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();let ok=true;
+ e.target.querySelectorAll('[required]').forEach(f=>{const bad=!f.value.trim()||(f.type==='email'&&!/^\S+@\S+\.\S+$/.test(f.value));const er=e.target.querySelector(`.err[data-for="${f.id}"]`);if(er)er.style.display=bad?'block':'none';if(bad)ok=false});
+ if(ok){document.getElementById('qok').style.display='block';e.target.reset()}});
+</script>
+</body>
+</html>
