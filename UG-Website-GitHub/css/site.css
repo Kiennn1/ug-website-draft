@@ -350,3 +350,8 @@ footer li a{transition:.2s}
 .fnews input{margin:0;background:#fff}
 .draft-flag{position:fixed;left:16px;bottom:16px;z-index:200;background:#111;color:#fff;font:700 12px "Nunito Sans",sans-serif;padding:8px 12px;opacity:.88;letter-spacing:.3px;max-width:calc(100vw - 100px)}
 .draft-flag b{color:#EF5927}
+
+/* PRIMELINK logo */
+.logo img{height:56px;width:auto;display:block}
+footer .logo img{height:60px}
+@media(max-width:760px){.logo img{height:36px}}
